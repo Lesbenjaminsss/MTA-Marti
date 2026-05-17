@@ -1,0 +1,6 @@
+<meta>
+    <info author="RP Server" version="1.0" description="Martı Taksi Meslek Sistemi"/>
+    
+    <script src="marti_server.lua" type="server"/>
+    <script src="marti_client.lua" type="client"/>
+</meta>
